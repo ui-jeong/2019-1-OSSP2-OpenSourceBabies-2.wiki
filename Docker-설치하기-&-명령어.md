@@ -9,7 +9,7 @@ sudo apt install software-properties-common
 ### docker 설치를 위한 경로 추가
 apt 리스트에 도커를 다운받기 위한 경로가 추가한다.
 ```
-1. ```gpg``` 다운받고 ```apt```리스트에 추가
+1. gpg 다운받고 apt 리스트에 추가
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 2. 버전에 맞게 다운
 sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable" 
